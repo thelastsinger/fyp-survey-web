@@ -34,7 +34,7 @@ public class MainService {
    // A method to add results to the DB
    public void addResults (UserAnswer userAnswer) {
 
-      int picIndex = 1;
+      int picIndex = 0;
       for (String pic : userAnswer.getImageNames()) {
          // If we are talking about the first kind of questions
          if (picIndex <=5) {
